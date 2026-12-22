@@ -25,11 +25,6 @@ These docs handle the everyday problems that show up when developers share logs,
 3. Turn on GitHub Private Vulnerability Reporting under **Settings > Code security and analysis** so `SECURITY.md` keeps reports private.
 4. Pair these docs with simple automation (like GitHub `actions/stale` for 14-day timeouts and Discord AutoMod regex rules for secret detection) set to flag and hold posts for human review instead of auto-banning. Ready-to-use YAML and regex configs live in the companion repo `community-ops-automation-workflows`.
 
----
-
-## Case Studies (`case-studies/`)
-
-This folder will hold before-and-after rewrites of live open-source AI and developer tools. Each study covers what works today, what is missing, and the updated version using these files.
 
 ---
 
